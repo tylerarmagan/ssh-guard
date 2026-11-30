@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SSH Guard | Security Dashboard</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><aside class="sidebar"><div class="brand"><span class="logo">◇</span><div><h2>SSH Guard</h2><small>Brute-Force Defense</small></div></div><small>MONITORING</small><nav>
+<a href="#dashboard">▦ Dashboard</a><a href="#alerts">△ Alerts</a><a href="#events">☷ Security Events</a><a href="#blocked">⊘ Blocked IPs</a><a href="#automation">ϟ Automation</a><a href="#settings">⚙ Configuration</a></nav>
+<div class="sidebar-bottom"><strong id="api-status">Connecting...</strong><p>SSH Security Platform</p><div class="detector-health"><small>DETECTION ENGINE</small><strong id="detector-status">Checking...</strong><small id="heartbeat-detail">Awaiting heartbeat</small></div><small>CY-367 · Network Security</small></div></aside>
+<main id="dashboard"><header><div><small class="accent">SECURITY OPERATIONS</small><h1>SSH Security Dashboard</h1><p>SSH brute-force detection and automated response</p></div><div><span id="connection-status">Connecting</span> <button id="refresh-button" title="Refresh">↻</button><p id="last-updated"></p></div></header>
+<section class="stats-grid">
+<article class="stat-card"><span class="stat-icon">›_</span><p>Failed Login Attempts</p><h2 id="failed-count">—</h2><small>All recorded failures</small></article>
+<article class="stat-card"><span class="stat-icon">⊘</span><p>Blocked IP Addresses</p><h2 id="blocked-count">—</h2><small>Active recorded blocks</small></article>
+<article class="stat-card"><span class="stat-icon">△</span><p>Detection Alerts</p><h2 id="alert-count">—</h2><small>Total detected incidents</small></article>
+<article class="stat-card"><span class="stat-icon">✓</span><p>Successful Logins</p><h2 id="success-count">—</h2><small>Recorded authentication</small></article></section>
+<section class="dashboard-grid">
+<article class="panel"><h3>Failed Login Activity <small>Last 60 minutes</small></h3><div class="chart-container"><canvas id="activity-chart"></canvas></div></article>
+<article class="panel"><h3>Top Offending IPs</h3><div class="panel-content" id="top-ips"></div></article>
+<article class="panel" id="events"><h3>Recent Security Events <select id="event-filter"><option>ALL</option><option>FAILED</option><option>SUCCESS</option><option>ALERT</option><option>BLOCK</option><option>UNBLOCK</option><option>ERROR</option></select></h3><div class="table-container"><table><thead><tr><th>Time</th><th>Source IP</th><th>Event</th><th>Action</th></tr></thead><tbody id="events-body"></tbody></table></div></article>
+<article class="panel" id="alerts"><h3>Detection Alerts</h3><div class="panel-content" id="alerts-list"></div></article>
+<article class="panel" id="blocked"><h3>Blocked IP Management</h3><div class="table-container"><table><thead><tr><th>Source IP</th><th>Blocked At</th><th>Reason</th><th>Status</th></tr></thead><tbody id="blocked-body"></tbody></table></div></article>
+<article class="panel" id="automation"><h3>Firewall Automation</h3><div class="panel-content" id="automation-list"></div></article></section>
+<section class="panel settings-panel" id="settings"><h3>Detection Configuration <small>Read only</small></h3><div class="settings-grid"><div><small>Protected Server</small><strong id="server-ip"></strong></div><div><small>Failure Threshold</small><strong id="threshold"></strong></div><div><small>Rolling Time Window</small><strong id="time-window"></strong></div><div><small>Automatic Response</small><strong id="auto-block"></strong></div></div></section>
+<footer>SSH Guard · CY-367 Network Security Project · Isolated lab environment</footer></main><script src="/static/dashboard.js"></script></body></html>
