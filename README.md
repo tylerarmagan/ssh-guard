@@ -1,6 +1,6 @@
 # SSH Guard
 
-A defensive SSH brute-force detection and automated response system developed for CY-367 Network Security.
+A defensive SSH brute-force detection and automated response system developed for a CY-367 Network Security course.
 
 SSH Guard monitors Linux authentication logs, detects repeated failed password attempts within a rolling window, applies targeted UFW rules, and displays security events in a live Flask dashboard.
 
