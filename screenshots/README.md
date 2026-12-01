@@ -2,7 +2,7 @@
 
 Chronological screenshots from the SSH Guard lab, organized by implementation and validation step. All 42 original image references are retained.
 
-## Step 01 — Virtual network configuration
+## Step 1 - Virtual network configuration
 
 ### Ubuntu Network
 
@@ -12,7 +12,7 @@ Chronological screenshots from the SSH Guard lab, organized by implementation an
 
 <img width="967" height="587" alt="Project(Step1-KaliNetwork)" src="https://github.com/user-attachments/assets/358ac1e2-c65e-4ab9-9b3c-66aaf34d0b64" />
 
-## Step 02 — Connectivity and SSH service
+## Step 2 - Connectivity and SSH service
 
 ### Kali Connectivity
 
@@ -30,7 +30,7 @@ Chronological screenshots from the SSH Guard lab, organized by implementation an
 
 <img width="812" height="230" alt="Project(Step2-SSHListening)" src="https://github.com/user-attachments/assets/e60214c4-2d02-4305-9c97-ea29b9218398" />
 
-## Step 03 — Authentication and logging
+## Step 3 - Authentication and logging
 
 ### Test Account
 
@@ -48,7 +48,7 @@ Chronological screenshots from the SSH Guard lab, organized by implementation an
 
 <img width="1717" height="272" alt="Project(Step3-FailedAuthentication)" src="https://github.com/user-attachments/assets/cd109633-66b7-444e-b304-1d695c57ed1e" />
 
-## Step 04 — Project initialization
+## Step 4 - Project initialization
 
 ### Project Structure
 
@@ -58,7 +58,7 @@ Chronological screenshots from the SSH Guard lab, organized by implementation an
 
 <img width="1837" height="202" alt="Project(Step4-LogVerification)" src="https://github.com/user-attachments/assets/4425b78e-7bac-4d67-aa7c-436f57242afe" />
 
-## Step 05 — Detection engine
+## Step 5 - Detection engine
 
 ### Detector Running
 
@@ -72,7 +72,7 @@ Chronological screenshots from the SSH Guard lab, organized by implementation an
 
 <img width="1327" height="332" alt="Project(Step5-BruteForceDetected)" src="https://github.com/user-attachments/assets/37d203d8-df56-4628-acf7-0e3c70b390ab" />
 
-## Step 06 — SQLite event storage
+## Step 6 - SQLite event storage
 
 ### Database Initialized
 
@@ -82,7 +82,7 @@ Chronological screenshots from the SSH Guard lab, organized by implementation an
 
 <img width="1030" height="215" alt="Project(Step6-DatabaseEvents)" src="https://github.com/user-attachments/assets/ec94ca84-1e9c-4a58-a522-a3cca8cb9419" />
 
-## Step 07 — Manual firewall verification
+## Step 7 - Manual firewall verification
 
 ### Firewall Configuration
 
@@ -108,7 +108,7 @@ Chronological screenshots from the SSH Guard lab, organized by implementation an
 
 <img width="1175" height="442" alt="Project(Step7-SSHAccessRestored)" src="https://github.com/user-attachments/assets/9fee93dd-cb1e-4531-bf49-7ce9672d7f45" />
 
-## Step 08 — Automated firewall response
+## Step 8 - Automated firewall response
 
 ### Automated Response Running
 
@@ -138,7 +138,7 @@ Chronological screenshots from the SSH Guard lab, organized by implementation an
 
 <img width="1176" height="275" alt="Project(Step8-AutomatedRecovery)" src="https://github.com/user-attachments/assets/d8ad2f7f-b7d4-436b-a504-dc79ffec793b" />
 
-## Step 09 — Dashboard backend
+## Step 9 - Dashboard backend
 
 ### Flask Server Running
 
@@ -152,7 +152,7 @@ Chronological screenshots from the SSH Guard lab, organized by implementation an
 
 <img width="1917" height="446" alt="Project(Step9-APIEvents)" src="https://github.com/user-attachments/assets/3e2e84e1-270f-4d45-a797-d8b2aece4228" />
 
-## Step 10 — Dashboard frontend
+## Step 10 - Dashboard frontend
 
 ### Dashboard Overview
 
@@ -162,7 +162,7 @@ Chronological screenshots from the SSH Guard lab, organized by implementation an
 
 <img width="1887" height="855" alt="Project(Step10-LiveDashboardUpdate)" src="https://github.com/user-attachments/assets/04f28947-6d47-4780-881d-a790f60a6be3" />
 
-## Step 11 — Detector health monitoring
+## Step 11 - Detector health monitoring
 
 ### Detector Health Online
 
@@ -180,13 +180,13 @@ Chronological screenshots from the SSH Guard lab, organized by implementation an
 
 <img width="1867" height="847" alt="Project(Step11-DashboardOffline)" src="https://github.com/user-attachments/assets/dc33146f-f09f-4565-8fa8-831dab483b57" />
 
-## Step 12 — Final end-to-end evaluation
+## Step 12 - Final end-to-end evaluation
 
 ### Below Threshold
 
 <img width="1572" height="701" alt="Project(Step12-BelowThreshold)" src="https://github.com/user-attachments/assets/3180a5f4-9ae8-4917-8295-15f8c0803e43" />
 
-### Automated response — security events and alerts
+### Automated response - security events and alerts
 
 <img width="1575" height="572" alt="Project(Step12-FullAutomatedResponse)" src="https://github.com/user-attachments/assets/8704c2d0-a2d5-4faf-93bb-59bd0d70b26f" />
 
